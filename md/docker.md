@@ -76,7 +76,6 @@ C'est quand-même très fastidieux de faire précéder toutes vos commandes `doc
 
 ```
 $ alias docker='sudo -g docker docker'
-$ alias docker compose='sudo -g docker docker compose'
 ```
 
 **Attention** : les alias ne fonctionnent pas dans les scripts ! dans un script, `bash` n'interroge pas sa liste d'alias pour exécuter une commande. En revanche, les alias peuvent être paramétrés dans certains scripts.
@@ -86,7 +85,6 @@ Pour éviter de définir cet alias à chaque lancement de VDI, vous pouvez crée
 ```bash
 $ cat ~/Documents/bashrc
 alias docker='sudo -g docker docker'
-alias docker compose='sudo -g docker docker compose'
 $ cat ~/Documents/x11_user_startup_$USER_STARTUP_SUFFIX.sh
 if [ ! -f ~/.bashrc ]; then
   cp -f ~/Documents/bashrc ~/.bashrc
